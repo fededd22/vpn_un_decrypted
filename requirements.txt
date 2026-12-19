@@ -1,0 +1,3 @@
+python-telegram-bot>=21.6,<23
+cryptography>=42
+python-dotenv>=1.0
